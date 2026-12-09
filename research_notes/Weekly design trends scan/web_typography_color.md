@@ -1,0 +1,114 @@
+# Web Design, Typography & Color Trends — Late Nov/Early Dec 2026 Scan
+
+**Research window:** searches run December 9, 2026, targeting coverage from roughly late November through early December 2026. Overall finding up front: **no major design publication published a distinct, dated "new this week" trend story in the searched window.** Smashing Magazine, It's Nice That, Awwwards, Creative Bloq, and CSS-Tricks did not surface any article datelined in the last 1–2 weeks that announced a genuinely new trend. The one confirmed, precisely-dated event in the window is Pantone's December 1, 2026 announcement of its 2027 Color of the Year. Everything else found is from evergreen/ongoing "2026 trend roundup" content (published at various points across 2026, mostly from SEO-oriented design/marketing blogs and page builders — Webflow, Figma resource library, DesignRush, Elementor, GoDaddy, IONOS, Vistaprint, Hostinger, freeforfonts, madegooddesigns, Creative Bloq's general 2026 piece) rather than fresh, dated reporting. This is noted explicitly per question below rather than being stretched to look new.
+
+## What new typography trends (variable fonts, font pairings, type-driven layouts) have been covered in design press or showcased on major sites in the last 1-2 weeks?
+
+### Takeaway
+No typography story broke in the last 1–2 weeks specifically; the dominant, repeatedly-cited 2026 typography narrative is that **variable fonts have crossed from "trend" to "default/best practice"** for serious type releases, alongside bold/expressive display type, kinetic (animated) type, and type-driven storytelling layouts. These are ongoing 2026 themes, not new-this-week news.
+
+### Cited Findings
+- Creative Bloq's 2026 typography feature is titled "Breaking rules and bringing joy: top typography trends for 2026," framing the year's typography as playful and rule-breaking — [Creative Bloq](https://www.creativebloq.com/design/fonts-typography/breaking-rules-and-bringing-joy-top-typography-trends-for-2026)
+- Multiple vendor/blog sources describe variable fonts as having moved from novelty to standard practice in 2026, letting designers control weight, width, slant and optical size from a single font file, with faster loading and smoother animation as practical benefits — [freeforfonts](https://freeforfonts.com/blog/2026-typography-forecast-fonts-that-will-define-design); [Kittl](https://www.kittl.com/blogs/author/kittl-team/page/4/)
+- Figma's web-design-trends resource library (Korean-language version) states typography in 2026 is moving past pure readability toward storytelling, with brands using custom fonts, large headlines, motion, and layered type styles for first-impression impact — [Figma Resource Library (ko-kr)](https://www.figma.com/ko-kr/resource-library/web-design-trends/)
+- Other commonly repeated 2026 typography threads across design/font blogs: bold/expressive display type, retro and nostalgic type revivals, kinetic/animated type, and AI-assisted font design/optimization — [madegooddesigns](https://madegooddesigns.com/font-trends-2026/); [Vistaprint](https://www.vistaprint.com/hub/font-trends)
+- Scroll-driven, type-heavy "scrollytelling" layouts are shifting from JavaScript libraries to native CSS. Chrome's developer documentation describes building these effects directly in CSS without relying on JavaScript, and Chrome's blog says native **scroll-triggered animations** (time-based animations that fire when crossing a scroll offset, distinct from scroll-linked effects) landed in **Chrome 145** — [Chrome Developers: Scrollytelling](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/scrollytelling); [Chrome Developers: Scroll-triggered animations](https://developer.chrome.com/blog/scroll-triggered-animations)
+- A Chrome Developer case study on Norwegian broadcaster NRK describes using scroll-driven techniques in storytelling articles, including a title page built to resemble a film poster with type animating up and out as the reader scrolls, moving from "janky, main-thread JavaScript implementations" to smooth, accessible, off-main-thread experiences — [Chrome Developers: NRK case study](https://developer.chrome.com/blog/nrk-casestudy)
+- Chrome's scroll-driven animation guidance includes a `prefers-reduced-motion` fallback that disables the storytelling motion for users sensitive to animation — [Chrome Developers: Scrollytelling](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/scrollytelling)
+
+### Inferences
+- The clearest "live" typography development with a specific technical date is the **Chrome 145 scroll-triggered animation API**, which is a browser/platform milestone rather than an aesthetic trend per se, but it directly enables the type-driven, scroll-storytelling layouts design blogs keep describing as a 2026 look.
+- Several "2026 typography trend" claims (adoption rates, "the headline story of 2026") come from font vendors and design-tool marketing blogs, so adoption-rate language should be treated as promotional rather than measured fact.
+
+### Gaps
+- No Smashing Magazine, CSS-Tricks, or Awwwards article specifically dated in the last 1–2 weeks (late Nov–early Dec 2026) covering a new typography development was found. Smashing's most recent located newsletter was Issue #587 (sent Dec 1, 2026, to 172,894 subscribers), but its content focus wasn't retrievable from search snippets — [Smashing Newsletter #587](https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-587/)
+- No specific named font release, foundry announcement, or font-pairing showcase tied to a precise date in the last two weeks was found.
+- Could not confirm current browser support breadth for native CSS scroll-driven animations (one dev blog claimed "universal" support, which was flagged as unverified and should be checked against caniuse.com/MDN directly rather than trusted here).
+
+## What color palette trends (e.g. specific hues, gradients, dark mode palettes, AI-generated palettes) are emerging or being discussed right now?
+
+### Takeaway
+The one unambiguous, precisely-dated color event in the window is **Pantone naming "Aqua Splash" (PANTONE 14-4812) as its 2027 Color of the Year on December 1, 2026** — a genuinely new-this-week announcement. Beyond that, 2026 color discourse centers on bright/saturated "dopamine" palettes and Y2K-nostalgia color, alongside warmer/earthier tones in adjacent interior-design forecasting, plus AI-assisted palette generation becoming a standard (not novel) tool feature.
+
+### Cited Findings
+- Pantone announced **Aqua Splash**, described as a "waterborne blue-green hue that refreshes and revives," as its 2027 Color of the Year, on Tuesday, December 1, 2026 — [ABC7](https://abc7.com/story/aqua-splash-pantones-2027-color-year-was-everywhere-summer/20107308/); [Fox4 News](https://www.fox4news.com/news/pantone-names-aqua-splash-2027-color-year)
+- Aqua Splash succeeds Cloud Dancer, Pantone's 2026 Color of the Year, which the reporting characterizes as having drawn backlash for being a quiet, neutral pick; Aqua Splash is framed as a shift toward a more dynamic, aquatic tone — [ABC7](https://abc7.com/story/aqua-splash-pantones-2027-color-year-was-everywhere-summer/20107308/)
+- Pantone is presenting an experiential public exhibition for the new color at Miami's Rubell Museum beginning December 3, 2026, timed to coincide with Art Basel Miami Beach — [Hospitality Design](https://hospitalitydesign.com/news/pantone-2027-color-of-the-year-aqua-splash/645362)
+- For the first time, Pantone paired the Color of the Year announcement with a nonprofit partnership, teaming with Water.org (global access to safe water and sanitation) — [Hospitality Design](https://hospitalitydesign.com/news/pantone-2027-color-of-the-year-aqua-splash/645362)
+- Figma's web design trends resource describes bright, saturated color palettes making a comeback in 2026, attributed to Y2K nostalgia, retro patterns, and "dopamine design" aesthetics — [Figma Resource Library](https://www.figma.com/resource-library/web-design-trends/)
+- Figma's 2026 trends material also frames maximalism as gaining ground alongside (not replacing) minimalism, built on "rich colors, overlapping visuals, bold fonts, and dense compositions" — [Figma Resource Library](https://www.figma.com/resource-library/web-design-trends/)
+- On the AI-palette-tool front: Pantone's own **Palette Generator**, built on Microsoft Azure OpenAI, entered beta in November 2025 for Pantone Connect users, bringing Pantone's color psychology/trend forecasting into a conversational tool; planned 2026 features include palettes built around the then-current Color of the Year — [Microsoft News](https://news.microsoft.com/source/2025/11/05/pantone-and-microsoft-unite-to-enhance-creative-exploration-through-ai); [Fast Company](https://www.fastcompany.com/91435187/pantone-color-generator-ai-tool)
+- Muzli's February 2026 roundup of color-palette tools treats AI generation as "table stakes," stating every major color tool now has an AI mode — a maturity/commoditization signal rather than a new feature — [Muzli](https://muz.li/blog/best-color-palette-tools-and-generators-for-designers-2026/)
+- Smaller, dated AI color-tool launches in 2026 include Colorpicker.Pinart.ai, which launched January 7, 2026 as an all-in-one AI color toolkit — [Product Hunt listing cited via search]
+- Adjacent interior/product-color forecasting (not web-specific, but relevant context for palette direction entering 2027) points toward warmer, earthier, darker palettes: one roundup frames 2026 palettes as moving toward natural, warm, darker tones; a separate winter 2026 palette guide ranks burgundy and terracotta highest; a designer survey names brown as the top color professionals expect to embrace in 2026 — [Homes & Gardens](https://www.homesandgardens.com/uk/interior-design/color-trends-2026); note this is interior-design sourcing, flagged as adjacent rather than web-design-specific.
+
+### Inferences
+- The Aqua Splash announcement (a cool, saturated aqua/teal) sits in some tension with the warmer, earthier "brown/burgundy/terracotta" direction reported in interior-design color forecasting — these are different industries (fashion/design-materials vs. interiors) and the apparent contradiction should be read as two different forecasting traditions rather than one wrong source; it's reasonable to expect web and brand palettes to pull from Aqua Splash specifically given Pantone's direct influence on digital brand/UI color choices historically.
+- Because AI palette generation is now described as "table stakes" rather than a differentiator, team workflow guidance should treat AI-assisted palette tools as a baseline utility, not a cutting-edge adoption decision.
+
+### Gaps
+- No design-press (Smashing, CSS-Tricks, Awwwards, It's Nice That, Dezeen, UX Collective) commentary specifically reacting to Aqua Splash as a *web/UI* color direction was found in the searched window — only general-news and fashion/lifestyle coverage of the Pantone announcement itself.
+- Could not confirm the exact Pantone hex/RGB values for Aqua Splash (PANTONE 14-4812) from the sources retrieved; only the Pantone numeric code and descriptive name were confirmed.
+- No specific brand or major website relaunch using Aqua Splash was found yet (announcement is only 8 days old as of this scan).
+
+## What web layout trends (bento grids, asymmetric layouts, maximalism vs minimalism, scroll-driven storytelling) are notable this week?
+
+### Takeaway
+No layout trend is "new this week" — bento grids, maximalism-vs-minimalism tension, and scroll-driven storytelling are all described across 2026 sources as established/ongoing patterns rather than fresh developments, with the one concrete dated technical change being Chrome 145's native scroll-triggered animation support.
+
+### Cited Findings
+- Bento grids are widely described as a mainstream, staying-power 2026 layout pattern rather than a new one; one source expects it to remain a staple in 2026 "just as it was in 2025," with origins traced to Apple popularizing the layout at WWDC 2023 — [freeCodeCamp](https://www.freecodecamp.org/news/bento-grids-in-web-design/)
+- Bento grids are commonly used for product feature showcases, portfolio layouts, pricing pages, and dashboard UIs, valued because tiles map cleanly onto component libraries and are cheap to maintain — [FreeCodeCamp/aggregated search summary]
+- Figma's 2026 trends content frames the current moment as minimalism and maximalism coexisting: minimalism persists (bento/White-space-driven "barely-there UI"), but maximalism is "taking up more space" via rich color, overlapping visuals, bold type, and dense compositions — [Figma Resource Library](https://www.figma.com/resource-library/web-design-trends/)
+- Clutch's 2026 update describes web designers shifting away from minimalism toward deliberate "intentional messiness"/maximalism, recommending a "controlled maximalism" that pairs bold visual effects with microinteractions and strong typography — [Clutch](https://clutch.co/resources/web-design-trends-high-converting-websites)
+- GoDaddy's 2026 trend list includes "Type Minimalism" and "Floating Minimalism" as refinements of minimalism (using scale, spacing, and typography alone to communicate), suggesting minimalism is evolving rather than disappearing — [GoDaddy](https://www.godaddy.com/resources/skills/web-design-trends)
+- Scroll-driven storytelling/"scrollytelling" is moving from JS libraries (GSAP, ScrollTrigger, etc.) to native CSS; Chrome's documentation and blog describe this shift, with **scroll-triggered animations landing natively in Chrome 145** as the concrete 2026 platform milestone, distinct from older scroll-linked effects — [Chrome Developers](https://developer.chrome.com/blog/scroll-triggered-animations)
+- NRK (Norwegian public broadcaster) is cited as a real-world scrollytelling implementation, using scroll-driven CSS techniques in storytelling articles for engagement, including a film-poster-style title treatment — [Chrome Developers: NRK case study](https://developer.chrome.com/blog/nrk-casestudy)
+- 3D and "immersive" elements continue to be listed as a top 2026 trend by Figma and cited third-party coverage (e.g., Designity, dated July 11, 2026), alongside IONOS describing "immersive 3D effects that give websites a tangible, almost plastic look" — [Designity](https://www.designity.com/blog/ui-ux-design-trends); [IONOS](https://www.ionos.com/digitalguide/websites/web-design/webdesign-trends/)
+
+### Inferences
+- The layout story for late 2026 is best framed as "bento-grid minimalism and maximalist density coexisting as two live, opposite tracks" rather than one trend winning — teams should expect client/brand requests to swing between the two rather than one approach fully superseding the other.
+- Chrome 145's native scroll-trigger support is the one piece of genuinely new, dated platform capability found; it likely reduces the performance/accessibility cost of scrollytelling sites going forward, which may accelerate (not launch) the bento/maximalist storytelling trend already in motion.
+
+### Gaps
+- No Awwwards "Site of the Day" picks from December 2026 were retrievable — the most recent GSAP-category site found was dated November 17, 2026, suggesting Awwwards' December 2026 picks either weren't yet indexed in search or weren't surfaced by the queries used. This is a real gap, not evidence of "nothing new."
+- No single named site/brand relaunch in the last 1–2 weeks exemplifying bento, maximalism, or scrollytelling specifically was identified (see brand/site question below for what was found).
+
+## Which specific brands, agencies, or sites are showcasing these trends?
+
+### Takeaway
+Concrete, named examples found in the search window are limited: NRK (editorial scrollytelling via native CSS) and Pantone itself (Aqua Splash exhibition/campaign) are the two clearly sourced, specific organizations; broader "which brands" claims from trend-roundup blogs were largely generic/unnamed and are flagged as such rather than repeated as fact.
+
+### Cited Findings
+- **NRK** (Norway's public broadcaster) is documented by Chrome Developers as using native CSS scroll-driven animation techniques in long-form storytelling articles, with a film-poster-style animated title page, as a real production example of the scrollytelling trend — [Chrome Developers: NRK case study](https://developer.chrome.com/blog/nrk-casestudy)
+- **Pantone** is itself the showcase for the color trend: it is staging a public experiential exhibition for Aqua Splash at Miami's **Rubell Museum**, opening December 3, 2026, timed to **Art Basel Miami Beach**, and partnering with nonprofit **Water.org** — [Hospitality Design](https://hospitalitydesign.com/news/pantone-2027-color-of-the-year-aqua-splash/645362)
+- Apple is repeatedly cited (retrospectively) as the originator/popularizer of the bento-grid layout via its WWDC 2023 marketing pages, which design blogs continue to reference as the pattern's origin point in 2026 trend writing — [freeCodeCamp](https://www.freecodecamp.org/news/bento-grids-in-web-design/)
+
+### Inferences
+- The scarcity of freshly-named "trend-showcase" brands/sites in this search window (versus the glut of generic blog-post trend lists) suggests design press is currently in a "listicle forecasting" phase for 2026 rather than an active "site spotlight" reporting cycle — consistent with the broader finding that nothing distinctly new broke in design journalism in the last 1–2 weeks.
+
+### Gaps
+- Awwwards' actual December 2026 Site-of-the-Day picks could not be retrieved via search (results topped out mid-November 2026), so any current "best in class" showcase sites for this exact week are unknown and would need a direct site visit to awwwards.com to confirm.
+- It's Nice That's most recent retrievable dated content was from June 2026; no December 2026 feature or site showcase was found.
+- No specific agency (e.g., a named studio) was credited by name for a dated, recent project in this window.
+
+## What do design publications (e.g. Smashing Magazine, CSS-Tricks, Awwwards, Muzli, It's Nice That, Dezeen, Creative Bloq) say about late-2026 web design direction?
+
+### Takeaway
+Direct, dated late-2026 editorial commentary from the named flagship publications was largely unreachable via search (pages indexed were either older, generic, or non-dated); the closest substantive, attributable publication-level content found is Creative Bloq's 2026 typography feature and Webflow's "2026 State of the Website" survey report, both of which lean on AI's growing role and friction between technical/non-technical teams rather than a specific aesthetic manifesto.
+
+### Cited Findings
+- Creative Bloq published a 2026 feature titled "Breaking rules and bringing joy: top typography trends for 2026" — confirmed as a real, current Creative Bloq article, though its exact publish date and full content could not be retrieved from search snippets alone — [Creative Bloq](https://www.creativebloq.com/design/fonts-typography/breaking-rules-and-bringing-joy-top-typography-trends-for-2026)
+- Webflow's "2026 State of the Website" report (its third annual edition, produced with research firm Vanson Bourne, surveying ~1,000 marketing/technology leaders) reports that 91% of technical leaders say there is some level of friction between technical and non-technical teams when making website changes, and that a majority of technical leaders believe AI is critical for website innovation over the next two years — [Webflow](https://webflow.com/resources/reports/2026-state-of-the-website)
+- Webflow's companion blog post "8 web design trends to watch in 2026" frames its trend list explicitly around how AI is reshaping both what designers can produce and what audiences expect — [Webflow Blog](https://webflow.com/blog/web-design-trends-2026)
+- Smashing Magazine's most recent confirmed newsletter is **Issue #587**, sent December 1, 2026 to 172,894 subscribers; confirmed upcoming Smashing programming in December 2026 includes a UX-measurement workshop running December 11–15 and a UX Strategy Masterclass with Vitaly Friedman on December 7 — but the newsletter's specific editorial content/trend commentary could not be retrieved — [Smashing Newsletter #587](https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-587/)
+- WebAIM's accessibility-trends commentary for 2026 frames the main direction as moving past a single "accessible" design standard toward respecting individual user settings/preferences (prefers-reduced-motion, high contrast, forced-colors, dark mode, text size, zoom level) — [WebAIM](https://webaim.org/blog/2026-predictions)
+- General accessibility guidance reiterates that dark mode is not inherently more accessible and that WCAG contrast requirements (commonly cited as a 4.5:1 ratio for normal text) apply regardless of light/dark theme, and must be tested in both modes separately — [Apple Human Interface Guidelines: Dark Mode]; [accessibilitychecker.org](https://www.accessibilitychecker.org/blog/dark-mode-accessibility/)
+
+### Inferences
+- The absence of retrievable, freshly-dated trend commentary from Smashing Magazine, CSS-Tricks, Awwwards' editorial blog, It's Nice That, and Dezeen in this specific window is itself informative: it suggests either (a) these publications' December 2026 content wasn't yet indexed by search at the time of this scan, or (b) genuinely nothing trend-worthy was published by them in the last 1–2 weeks. Given that CSS-Tricks has been largely dormant as an active publication for some time, and the others returned mostly stale or undated pages, (a) is plausible for Awwwards/It's Nice That specifically, while (b) is the more defensible read for CSS-Tricks.
+- The Webflow and WebAIM material both point toward the same undercurrent: 2026's "direction" is less about a single new look and more about (1) AI reshaping workflows/tooling and team friction, and (2) accessibility shifting from one-size-fits-all compliance toward respecting user-level preferences — a useful framing for the team even without a flashy new aesthetic trend to report.
+
+### Gaps
+- Could not retrieve dated, substantive articles from Awwwards' own editorial blog (as opposed to its site gallery), It's Nice That, Dezeen, UX Collective, or CSS-Tricks from the last 1–2 weeks; this is a genuine source-access gap in this scan, not a confirmation that these outlets published nothing.
+- Could not retrieve the full text/content of Smashing Newsletter #587 or the Creative Bloq typography feature beyond their titles and general framing — a follow-up direct fetch of smashingmagazine.com and creativebloq.com would be needed to extract specific named trends and examples from those two pieces.
