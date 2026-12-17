@@ -1,0 +1,146 @@
+# Mobile App UX and Interaction/Motion Design Trends — as of mid-December 2026
+
+Scope note: Genuinely dated December 2026 (or very-late-November 2026) material is flagged explicitly. Where the most recent 1–2 weeks lacked enough primary material, broader late-2026 (Sept–Dec 2026) context is included and labeled as background. Several otherwise-relevant outlets (9to5mac.com, techradar.com, tomsguide.com, androidheadlines.com) could not be directly fetched in this session (DNS/network restriction on the research sandbox) — findings from them are reported second-hand via WebSearch snippet summaries only, and are flagged as lower-confidence/unverified-primary-source where that matters.
+
+## Have Apple or Google released or previewed design-system updates (HIG / Liquid Glass / Material 3 Expressive) shaping app UI trends in late 2026?
+
+### Takeaway
+Both platforms are in an iteration/consolidation phase rather than a brand-new paradigm shift: Apple spent Nov–Dec 2026 giving users more granular control over "Liquid Glass" (the visual language introduced at WWDC 2025/iOS 26) rather than changing the language itself, while Google pushed Material 3 Expressive (introduced May 2025) from "experimental" to "stable" in Compose in early December 2026, formally beginning the deprecation of Material 2.
+
+### Cited Findings
+- Apple's "Liquid Glass" material (introduced June 2025 as the biggest visual overhaul since iOS 7) remains the dominant visual language going into Dec 2026; Apple's own developer "Liquid Glass" design-gallery page continues to be updated with third-party examples (first published Nov 2025, updated again April 2026 per MacRumors) — [Apple Developer: Liquid Glass](https://developer.apple.com/documentation/technologyoverviews/liquid-glass), [MacRumors, April 2026](https://www.macrumors.com/2026/04/06/apple-liquid-glass-design-gallery-update/)
+- The April 2026 refresh of Apple's design gallery features AllTrails, CARROT Weather, Fantastical, Kroger, SketchPro, Trello, Le Monde, and Monzo (revamped tab bar, grouped toolbar icons) as Liquid Glass adoption examples, with before/after (iOS 18 vs iOS 26) comparisons for CNN, American Airlines, Tide Guide, and GrowPal — [MacRumors](https://www.macrumors.com/2026/04/06/apple-liquid-glass-design-gallery-update/); second-hand via search snippet, [Gadget Hacks analysis](https://apple.gadgethacks.com/news/apple-liquid-glass-developer-gallery-explained-adoption-gaps-and-wins/)
+- A design-press critique (Gadget Hacks) argues Apple's gallery is a curated showcase, not evidence of broad adoption — the featured apps are "the ones that have already solved the problem"; some commenters say certain showcased redesigns are less usable than the apps they replaced — [Gadget Hacks via search](https://apple.gadgethacks.com/news/apple-liquid-glass-developer-gallery-explained-adoption-gaps-and-wins/)
+- Apple continues to respond to user pushback on Liquid Glass transparency/legibility: iOS 26.1 (Nov 2025) added a system-wide Settings toggle with only two states ("Clear" and "Tinted"); iOS 26.2 (shipped mid-December 2025, with its final beta coverage continuing into ~Dec 2025–early 2026) went further and added a true slider (not just two states) for Liquid Glass transparency specifically on the Lock Screen clock, reachable via Customize → tap clock → Liquid Glass slider — [MacRumors](https://www.macrumors.com/2025/11/04/ios-26-2-liquid-glass-slider/), [9to5mac](https://9to5mac.com/2025/11/04/ios-26-2-adds-liquid-glass-slider-to-customize-your-lock-screen/), [TechRadar via search](https://www.techradar.com/phones/ios-26-2-will-take-another-big-step-towards-fixing-liquid-glass-for-good)
+- Press framing (TechRadar, 9to5mac headline "iOS 26.2 expands Liquid Glass in three ways") treats this as a continuing pattern of Apple "fixing"/dialing back Liquid Glass intensity release over release in response to legibility complaints, rather than retiring the material — [9to5mac headline via search](https://9to5mac.com/2025/12/15/ios-26-2-expands-liquid-glass-in-three-ways-heres-whats-new/) — NOTE: this 9to5mac article could not be fetched directly; only the headline/URL slug is confirmed, full content unverified.
+- As of the searches run, no system-wide (beyond Lock Screen clock) Liquid Glass transparency slider has been confirmed; one outlet explicitly states "it's not clear if Apple plans to expand the slider beyond the Lock Screen" — [9to5mac via search summary](https://9to5mac.com/2025/11/04/ios-26-2-adds-liquid-glass-slider-to-customize-your-lock-screen/)
+- Google's Compose Material 3 library reached version 1.5.0 (stable) as of December 2, 2026, per Google's own Jetpack releases page, with Compose Material 2 now marked deprecated — [Android Developers / Jetpack releases](https://developer.android.com/jetpack/androidx/releases/compose-material3)
+- A December 2026 Android Headlines article (second-hand via search snippet; could not fetch directly) reports that Material 3 Expressive components — floating toolbars, split buttons, button groups, wavy progress indicators — plus expressive colors, shapes, and motion are now stable (previously experimental), and that Google has stopped fixing Material 2 bugs to push developers toward Material 3 Expressive — [Android Headlines via search](https://www.androidheadlines.com/2026/12/compose-material-3-expressive-stable-material-2-deprecated.html)
+- Background (pre-Dec-2026, for context): Material 3 Expressive was introduced by Google in May 2025 alongside Android 16, began rolling out to Pixel devices from September 2025, introduced a spring-based motion system and a 35-option shape library, and most of Google's own app redesign work to the language was largely complete by December 2025 — [9to5Google via search](https://9to5google.com/2025/10/12/google-material-3-expressive-redesign/), [Google blog via search](https://blog.google/products/android/material-3-expressive-android-wearos-launch/)
+- Lock screen widgets are a live platform battleground: Android 16 restored lock-screen widgets (removed for years prior), implementation varies by OEM; iOS 26 is reported by Tom's Guide (via search snippet) to still lead on lock-screen customization depth (multiple switchable lock screens, widgets repositionable to bottom of screen for one-handed reach, widget subject-overlap-with-clock treatment in photo wallpapers) — [GSMArena via search](https://www.gsmarena.com/newscomm-66853.php), [Tom's Guide via search](https://www.tomsguide.com/phones/i-tested-the-new-lock-screen-customization-with-ios-26-vs-android-16-and-theres-a-clear-winner)
+- A Tom's Guide piece titled "Android 17 vs iOS 27 — which platform does lock screen widgets the best?" surfaced in search results, implying forward-looking beta/preview coverage of next-gen OS versions already circulating by Dec 2026 — but this could not be fetched directly (DNS blocked) to confirm whether it concerns real betas or speculative/rumor framing. **Treat as unverified** — flagged explicitly as a gap below.
+
+### Inferences
+- The dominant 2026 design-system narrative for both platforms is "refine and empower user control" rather than "replace the language": Apple is adding intensity controls to Liquid Glass; Google is stabilizing/hardening Material 3 Expressive's component set rather than introducing a Material 4.
+- Because Apple's own gallery updates (Nov 2025, April 2026) are being used as an ongoing developer-relations/marketing device, continued periodic refreshes of that gallery are a reasonable indicator to watch for future "what's trending in Liquid Glass adoption" signals, though it's a curated/non-representative sample per critics.
+- Material 2's formal deprecation (effectively forced by Google no longer fixing bugs) means more Android apps will visibly adopt Material 3 Expressive visual traits (wavy progress indicators, floating toolbars, expressive color/shape/motion) through H1 2027 simply due to maintenance pressure, not purely aesthetic choice.
+
+### Gaps
+- Could not confirm or deny the existence of an "iOS 27" or "Android 17" beta/preview as of Dec 17, 2026 — search results surfaced titles referencing both, but the underlying articles (Tom's Guide, a MacRumors forum thread) could not be fetched directly due to sandbox network restrictions, and MacRumors forum threads are user speculation, not confirmed Apple announcements. This should be verified by another researcher with unrestricted fetch access before being reported as fact.
+- Could not independently verify the full contents of the 9to5mac "iOS 26.2 expands Liquid Glass in three ways" article (fetch blocked); only headline/URL confirmed.
+- No primary Apple HIG changelog page was found/fetched that explicitly dates a December 2026 HIG revision; this is inferred only from the design-gallery update cadence and iOS 26.2 feature coverage.
+
+## What interaction/motion design trends are app designers and design publications discussing (haptics, scroll-driven animation, AI chat/agent interfaces, voice UI)?
+
+### Takeaway
+The clearest, most-repeated 2026 motion-design theme across design blogs is that motion in AI-driven interfaces should communicate system state/reasoning ("functional motion") rather than decorate, paired with an emerging counter-trend of giving users an explicit way to reduce or disable AI-related motion; voice and haptics are being discussed as supporting, multimodal layers rather than touch replacements, and gesture design is maturing toward "gesture + visible fallback" for accessibility rather than gesture-only interaction.
+
+### Cited Findings
+- A 2026 design-trends piece (Designmodo) argues that in AI product interfaces, "motion serves function, not decoration," citing examples like loading states that expose an agent's reasoning chain and state transitions that make an agent's "thinking" visible — [Designmodo via search](https://designmodo.com/motion-design/)
+- The same piece claims 2026 motion design is increasingly AI-generated rather than hand-keyframed — [Designmodo via search](https://designmodo.com/motion-design/)
+- A UI-trends article describes AI positioned as a "thoughtful copilot — present, optional, and respectful of human context," living "in the margins, not the main stage" of the interface — [source via search, exact outlet unclear from snippet]
+- The same source calls out a specific "Reduce Motion" option on a Microsoft AI website as an example of a 2026 UI trend being about giving users a way to say "stop" to AI-driven motion, not just adding more of it
+- A design-evolution write-up references Microsoft's "Agent UX Principles" and Salesforce's "Agentic Interface Guidelines" as emerging reference frameworks for agent interface design — [via search, vadapayasam.github.io design-evolution post](https://vadapayasam.github.io/warehouse/sketch/2026-06-01-design-evolution.html)
+- Nielsen Norman Group (NN/g), per secondary summaries (NN/g's own article pages returned as index-only, not fetchable with full text), published an April 2026 piece "AI agents as users" (Sarah Gibbons and Kate Moran) arguing the category of "user" now structurally includes AI agents alongside humans — [summarized via search, nngroup.com index]
+- NN/g's 2026 framing (per a third-party checklist citing NN/g) defines an AI agent as "a system that pursues a goal by iteratively taking actions, evaluating progress, and deciding its own next steps," and frames agent-design choices along an autonomy spectrum from fully manual to fully autonomous, matched to task risk/trust — [Agent UX Design Patterns checklist via search](https://www.agenticwire.news/article/agent-ux-design-patterns)
+- Same secondary source attributes to NN/g the principle that "the benefit of AI shrinks as correction effort grows," i.e., human review should be reserved for genuinely costly-to-get-wrong actions — [via search, agenticwire.news]
+- Gesture design commentary: a 2026 Muzli piece states "any gesture-dependent interaction needs a visible fallback. If your swipe-to-delete doesn't have a tap-based alternative, you've excluded users with motor impairments" — [Muzli via search](https://muz.li/blog/whats-changing-in-mobile-app-design-ui-patterns-that-matter-in-2026/)
+- Voice UI: survey data cited in trend roundups puts voice-assistant privacy concern at roughly 41% of users worried about "who is listening" and data use; multiple sources frame 2026 voice UI as complementary to touch rather than a touch replacement — [via search, exact source for the 41% stat unclear/uncited in original]
+- Haptics are discussed mainly as part of "multimodal design" (touch/haptics + voice + vision + sensor context) rather than as a standalone 2026 trend with adoption data; no dated/quantified haptics-specific finding was located — see Gaps.
+- A specific notable motion/AI UI example: a Jitter-built case study describes a ~7-second product-animation explainer built specifically for "an AI agent feature in a task app," illustrating applied use of motion tools for explaining agent behavior to users — [Contra/Jitter case study via search](https://contra.com/p/M2oNmNEk-motion-ai-product-animation-for-ai-agent-feature)
+- Codrops (tympanus.net) maintains an open-source library of interface motion experiments ("Atomic Motion") that includes voice-agent UI explorations as a category — [Codrops via search](https://tympanus.net/codrops/discover/atomicmotion/)
+
+### Inferences
+- The "motion that reveals system reasoning" pattern (loading states exposing an agent's "thinking") is likely to keep appearing in app redesigns that embed chat/agent features through 2027, as it solves a real trust/latency problem (users waiting on AI responses) rather than being purely decorative — but this is an inference, not independently confirmed via adoption data.
+- The simultaneous rise of "reduce motion for AI" options suggests a maturing backlash/accessibility correction cycle similar to what happened with general motion-reduction settings (prefers-reduced-motion) a few years prior, now being extended specifically to AI-feature animations.
+
+### Gaps
+- Could not find a single authoritative/primary 2026 report (e.g., from NN/g, IDEO, or a major platform vendor) consolidating haptics-specific adoption trends with hard data; most results were vendor/agency blog aggregation pieces repeating similar claims without original research backing them.
+- Could not fetch NN/g's own article pages in full (nngroup.com returned only index/listing pages in search); the "AI agents as users" framing is reported second-hand and should be verified against the primary nngroup.com article text by a researcher with direct access.
+- No specific December 2026 (last 2-4 weeks) dated motion-design article was found — the Designmodo and Muzli pieces are dated earlier in 2026 and treated here as broader 2026 background context rather than "last two weeks" material.
+
+## Are there notable app redesigns from the last 1–2 weeks (or broader Dec 2026/late-2026) signaling a trend?
+
+### Takeaway
+The most recent dated, verifiable redesign events found are Mastodon 5's web-interface overhaul (shipped December 2, 2026) and Google's Compose Material 3 Expressive stable release (also dated to on/around December 2, 2026); Netflix's mobile-app vertical-feed ("Clips") redesign, while a major 2026 trend signal, launched earlier in the year (around April 30, 2026) and is included as broader late-2026 context since it continues to be discussed into December.
+
+### Cited Findings
+- Mastodon 5 was released December 2, 2026, including a redesigned web interface with a new composer — described by App Developer Magazine as the project's biggest visual change in years — [App Developer Magazine via search]
+- Automattic acquired Miles, described as "an AI design agent built for WordPress," per an App Developer Magazine post also dated December 2, 2026 — [App Developer Magazine via search]
+- Netflix rolled out a redesigned mobile app around April 30, 2026 (announced in Netflix's Q1 2026 shareholder letter), introducing a vertical, TikTok-style video feed called "Clips," plus a cleaner overall interface and overhauled navigation; the feed's right-side action buttons visually resemble TikTok's — [Tom's Guide via search](https://www.tomsguide.com/entertainment/netflix/netflix-finally-embraces-vertical-video-with-redesigned-iphone-app-heres-what-it-looks-like-now), [BGR via search](https://bgr.com/2161485/netflix-vertical-clips-update-tiktok-why/), [Fast Company via search](https://www.fastcompany.com/91534522/netflix-goes-vertical-with-its-new-mobile-app)
+- Coverage frames Netflix's move as both a response to TikTok-style short-form competition and a continuation of earlier short-clip features (Fast Laughs, Kids Clips, both from 2021) — i.e., not a wholly novel pattern but an escalation of an existing one — [via search, multiple outlets]
+- Netflix has stated plans to add category browsing within the Clips feed "in the coming months" (as of the April 2026 rollout) — [via search]
+- A Mobbin-curation roundup (CoolCuration, "last updated: 7 December 2026") reports 8 apps newly added to Mobbin's design-pattern library for December 2026 (4 iOS, 4 Web), including DICE (waitlist flow) and Meta's "Muse"-to-"Superhuman" AI-labeling features; it specifically calls out "two apps that ask before they act for you" — one described as a personal agent requesting approval before spending, another as an inbox that previews what a new filter/label will catch before applying it — [CoolCuration via search](https://coolcuration.com/mobbin-new-december-2026) — NOTE: this is a third-party curation blog, not Mobbin's own primary listing; full detail/app names beyond the teaser snippet could not be confirmed.
+- Fitbit is reported (via Yahoo Tech / T3, surfaced in search but not independently dated to Dec 2026) to be receiving a "major Android redesign," framed as already partially rolled out to some users — treated as background, not confirmed to the last-2-weeks window — [Yahoo Tech via search](https://tech.yahoo.com/wearables/articles/fitbit-getting-major-android-redesign-073000138.html)
+- BlueMail's "2026 redesign" is described as rolling out across iOS and Android "over the coming weeks" per its own blog post, but no specific December date was confirmed — [BlueMail blog via search](https://bluemail.me/blog/bluemail-2026-redesign/)
+
+### Inferences
+- The "agent that asks before acting" pattern called out in the December 2026 Mobbin roundup (approval-before-spend, preview-before-filter-applies) directly matches the NN/g-adjacent "autonomy spectrum matched to task risk" principle found under the motion/interaction question above — suggesting this is converging into a recognizable, named interaction pattern for agentic app features in Q4 2026, even though specific app names beyond DICE/Meta Muse could not be fully confirmed from the available snippet.
+- Netflix's vertical-feed redesign (though not from the last 2 weeks) remains the most-cited concrete evidence in design press of "short-form vertical video feed as default navigation pattern" spreading beyond social apps into mainstream entertainment apps — a trend likely to keep being referenced through December 2026 commentary.
+
+### Gaps
+- Could not obtain the full named app list from the December 2026 Mobbin/CoolCuration roundup (only a teaser/summary was returned by search, not the full article text); a direct fetch of coolcuration.com or mobbin.com would be needed to get all 8 named apps and their specific UI patterns.
+- Could not confirm an exact December 2026 date for the Fitbit Android redesign or BlueMail rollout — both are treated as "rolling out around this period" rather than confirmed last-2-weeks events.
+- No other major-app (top-50) redesign with a confirmed date inside the Dec 3–17, 2026 window was found in this search pass; this may reflect a genuinely quiet period for major redesigns, or a gap in search-index freshness — flagging rather than asserting either explanation.
+
+## What design tools (Figma, Framer, Lottie, Rive) are driving these motion/interaction trends?
+
+### Takeaway
+Figma has added native, physics-based motion tooling ("Figma Motion," in beta since June 2026) with November 2026 updates adding spring-based animation styles and Lottie export previews; Rive continues to position itself as the tool for interactive/stateful runtime UI animation (adding scripting and an AI coding agent in 2026 per its own blog), while LottieFiles remains the dominant distribution/export format, with vendors drawing a now-common division of labor: Figma/Figma Motion for design-to-motion handoff, Rive for interactive runtime animation, Lottie for lightweight distributed playback.
+
+### Cited Findings
+- Figma Motion is Figma's built-in animation tool, in beta as of June 2026; its export formats include MP4, GIF, WEBM, and Animated SVG, with Lottie output available via the separate LottieFiles plugin — [LottieFiles blog via search](https://lottiefiles.com/blog/inside-lottiefiles/the-lottie-power-stack-2026)
+- A Figma product-forum post (dated to around November 2026) announced new physics-based springs, a new animation "style" system, and Lottie export previews as Figma Motion updates — [Figma Forum via search](https://forum.figma.com/product-updates-3/new-figma-motion-updates-physics-based-springs-style-and-lottie-export-previews-59976)
+- LottieFiles' own comparison content frames tool choice by where the animation "lives": Rive for interactive/stateful UI animation, Figma Motion for in-Figma design-to-motion work — [LottieFiles via search](https://com.lottiefiles.com/blog/working-with-lottie-animations/lottiefiles-or-rive)
+- Rive's own 2026 blog lists new releases including scripting capability and an AI coding agent for building interactive animations — [Rive blog via search](https://www.rive.app/blog)
+- LottieFiles claims (vendor-stated, unverified independently) that more than 15 million designers and developers use Lottie — [LottieFiles via search]
+- A G2 listing claims (vendor/community-sourced, unverified) that products built with Rive collectively reach "over 2 billion users worldwide" — [G2 via search]
+- A commonly cited workflow pairing: static UI design in Figma, then adding interactive animations in Rive — [Hack Design via search](https://www.hackdesign.org/toolkit/rive/)
+- Competing/adjacent tools named alongside Figma Motion, Rive, and Lottie in 2026 comparison content include MotionKit and Jitter — [via search, various comparison roundups]
+
+### Inferences
+- Figma's move to add native physics-based motion (springs, animation "styles") directly mirrors Material 3 Expressive's own spring-based motion system introduced on Android in 2025 — suggesting spring/physics-based easing (rather than traditional easing curves) is becoming a convergent default across both design tools and platform design systems simultaneously.
+- The growing distinction between "Rive for interactive runtime" vs. "Lottie for lightweight playback" vs. "Figma Motion for handoff" suggests design teams are increasingly using multiple motion tools in combination per project rather than standardizing on one, which raises (but does not confirm) a likely increase in design-to-engineering handoff complexity for motion specs.
+
+### Gaps
+- All tool-adoption claims (user counts, "billions of users reached") are vendor-sourced marketing figures and could not be independently verified; flagged explicitly rather than reported as fact.
+- No independent, non-vendor industry survey (e.g., a Design Tools Survey or similar) covering Dec 2026 tool-usage share was found in this search pass.
+
+## Onboarding patterns and AI-driven personalization (supplementary — folds into "navigation/onboarding" and "AI personalization" categories from the objective)
+
+### Takeaway
+2026 onboarding trend commentary converges on "visible, user-correctable personalization" and "AI does the setup for you" as the two dominant patterns, alongside continued use of self-selection ("What are you here to do?") screens and a general push toward skippable, low-friction flows — though most sources are vendor/agency blogs rather than independent research, so treat the framing as directional.
+
+### Cited Findings
+- A ScreensDesign analysis of 16 recorded onboarding screens treats personalization as credible to users only when they can see what changed and correct it; the report explicitly caveats that its "trend" label describes a recurring choice within its own small sample, not proven market-wide frequency or conversion lift — [ScreensDesign via search](https://screensdesign.com/articles/app-onboarding-trends-2026/)
+- Appcues highlights Notion's onboarding, where a welcome survey updates a live UI preview as users answer, and Clay, which uses signup answers to generate a context-aware first workflow, as examples of "personalization that changes the product" rather than just copy — [Appcues via search](https://www.appcues.com/blog/the-10-best-user-onboarding-experiences)
+- Appcues separately lists "AI does the setup" as a named onboarding pattern in its 2026 guide — [Appcues via search](https://www.appcues.com/blog/the-10-best-user-onboarding-experiences)
+- A health-app-focused piece argues agentic AI is becoming the orchestration layer for onboarding flows specifically in that vertical — [dev.to/paywallpro via search](https://dev.to/paywallpro/top-onboarding-experiences-in-health-apps-4dlp)
+- Appcues advises skippable welcome flows and sparing modal use as general 2026 onboarding guidance — [Appcues via search](https://www.appcues.com/blog/mobile-onboarding)
+- A circulating claim that "40% of professional applications will use task-specific AI agents for onboarding by 2026" appeared in search results without a traceable primary source — explicitly not to be relied upon.
+
+### Inferences
+- The "visible, correctable personalization" principle lines up with the broader agentic-UI trust principles found under the motion/interaction question (transparency, user control, graceful correction) — suggesting a consistent cross-cutting 2026 design value ("show your work, let users fix it") spanning onboarding, in-app agent features, and AI personalization broadly, rather than being onboarding-specific.
+
+### Gaps
+- Could not find independent, dated (last 2–4 weeks) onboarding-specific case studies; the ScreensDesign and Appcues material is 2026-dated but not clearly within the Dec 2026 window specifically — treated as broader 2026 background.
+- The 40%-by-2026 agentic-onboarding statistic should be treated as unsourced/unverified and excluded from any confident report claim.
+
+## Notification and widget design trends (supplementary)
+
+### Takeaway
+Lock-screen widgets remain a key 2026 battleground between iOS 26 and Android 16, with Apple generally reported to lead on customization depth (multiple switchable lock screens, repositionable widgets, photo-wallpaper/clock overlap treatment) while Android 16 restored lock-screen widgets after their earlier removal, with OEM-dependent implementation variance.
+
+### Cited Findings
+- iOS 26 allows users to create and switch between multiple customized Lock Screens — [Tom's Guide via search](https://www.tomsguide.com/phones/i-tested-the-new-lock-screen-customization-with-ios-26-vs-android-16-and-theres-a-clear-winner)
+- iOS 26 added the ability to move Lock Screen widgets to the bottom of the display, specifically to ease one-handed tapping — [MacRumors via search](https://www.macrumors.com/how-to/ios-move-lock-screen-widgets-bottom-display/)
+- Tom's Guide (via search snippet) reports Android 16 allows selecting up to three icon-sized lock-screen widgets, versus iOS 26 supporting roughly two to four small (1×1) widgets depending on the specific comparison cited — figures vary slightly between the two cited comparison pieces, flagged as a minor inconsistency rather than resolved — [Tom's Guide via search]
+- Android lock-screen widgets were previously removed from the OS for an extended period and were restored with Android 16; implementation/appearance varies by device manufacturer (OEM-dependent) — [GSMArena via search](https://www.gsmarena.com/newscomm-66853.php)
+- On iOS 26, photo-wallpaper subjects are designed to remain visible and can overlap the clock in "unique" ways as part of the Liquid Glass lock-screen treatment — [via search, MacRumors guide content]
+
+### Inferences
+- The repeated design emphasis on one-handed widget reachability (bottom-of-screen repositioning) reflects continuing phone-size-driven ergonomics pressure independent of the Liquid Glass visual refresh itself.
+
+### Gaps
+- Could not fetch Tom's Guide's "Android 17 vs iOS 27" widget-comparison piece directly (DNS-blocked in this sandbox); its claims about next-generation OS widget design are unverified and should not be treated as confirmed without a follow-up fetch from an unrestricted environment.
+- No December-2026-specific (last 2 weeks) notification-design (as distinct from widget-design) finding was located in this research pass — this is a clear gap; a follow-up search specifically on "notification design trends" / "Dynamic Island" / "Live Activities" updates in Dec 2026 would be needed to close it.
